@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zaštita Prirode</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+  <!-- Sticky header -->
+  <header class="site-header" role="banner">
+    <div class="container">
+      <h1 class="logo"><a href="#top">Zaštita Prirode</a></h1>
+      <nav class="top-nav" aria-label="Brza navigacija">
+        <a href="#more">More</a>
+        <a href="#zagadjenje">Zagađenje</a>
+        <a href="#utjecaj">Naš utjecaj</a>
+        <a href="#doprinos">Doprinos</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Anchoring target for back-to-top -->
+  <div id="top"></div>
+
+  <!-- Sidebar icons -->
+  <aside class="sidebar" aria-label="Ikone sekcija">
+    <a href="#more" title="O moru" aria-label="O moru">🌊</a>
+    <a href="#zagadjenje" title="Zagađenje mora" aria-label="Zagađenje mora">♻️</a>
+    <a href="#utjecaj" title="Naš utjecaj" aria-label="Naš utjecaj">👣</a>
+    <a href="#doprinos" title="Što možemo učiniti" aria-label="Što možemo učiniti">💡</a>
+  </aside>
+
+  <main>
+
+    <!-- Sekcija: More -->
+    <section id="more" class="section">
+      <div class="text">
+        <h2>O moru</h2>
+        <p>Mora pokrivaju više od 70% Zemljine površine i dom su milijunima vrsta. Reguliraju klimu, proizvode kisik i osiguravaju hranu za milijarde ljudi.</p>
+      </div>
+      <div class="image">
+        <img loading="lazy" decoding="async" width="1600" height="1067"
+             src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=1600&auto=format&fit=crop"
+             alt="Oceanski val" />
+      </div>
+    </section>
+
+    <!-- Sekcija: Zagađenje -->
+    <section id="zagadjenje" class="section reverse">
+      <div class="text">
+        <h2>Zagađenje mora</h2>
+        <p>Plastika, kemikalije i otpad svake godine ugrožavaju živote morskih vrsta. Mikroplastika je pronađena čak i u vodi koju pijemo.</p>
+      </div>
+      <div class="image">
+        <img loading="lazy" decoding="async" width="1600" height="1067"
+             src="https://images.unsplash.com/photo-1521207418485-99c705420785?q=80&w=1600&auto=format&fit=crop"
+             alt="Plastika u moru" />
+      </div>
+    </section>
+
+    <!-- Sekcija: Naš utjecaj -->
+    <section id="utjecaj" class="section">
+      <div class="text">
+        <h2>Kako mi utječemo</h2>
+        <p>Naše svakodnevne odluke — od izbora hrane do načina putovanja — direktno utječu na zdravlje oceana. Pretjerani ribolov, otpad i emisije CO₂ mijenjaju ekosustave.</p>
+      </div>
+      <div class="image">
+        <img loading="lazy" decoding="async" width="1600" height="1067"
+             src="https://images.unsplash.com/photo-1483683804023-6ccdb62f86ef?q=80&w=1600&auto=format&fit=crop"
+             alt="Ribar na moru u zalasku" />
+      </div>
+    </section>
+
+    <!-- Sekcija: Doprinos -->
+    <section id="doprinos" class="section reverse">
+      <div class="text">
+        <h2>Što možemo učiniti</h2>
+        <ul class="bullets">
+          <li>Smanji korištenje jednokratne plastike</li>
+          <li>Recikliraj i pravilno odlaži otpad</li>
+          <li>Podrži održivi ribolov i lokalne inicijative</li>
+          <li>Sudjeluj u čišćenju obale i edukaciji</li>
+        </ul>
+      </div>
+      <div class="image">
+        <img loading="lazy" decoding="async" width="1600" height="1067"
+             src="https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?q=80&w=1600&auto=format&fit=crop"
+             alt="Ronilac i morski svijet" />
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Back to top button -->
+  <button id="backToTop" class="back-to-top" aria-label="Povratak na vrh">↑</button>
+
+  <script src="assets/script.js" defer></script>
+</body>
+</html>
